@@ -1,0 +1,29 @@
+neighbourhood_cleansed,listings,pct_active,median_price,median_rev_all,median_rev_active
+Parkside,74,86.0,296.0,63320.0,70380.0
+Castro/Upper Market,152,84.0,333.0,55140.0,66044.0
+Outer Mission,64,84.0,277.0,54506.0,63740.0
+Outer Richmond,112,88.0,285.0,50894.0,54420.0
+Outer Sunset,164,82.0,283.0,48760.0,59175.0
+Excelsior,63,86.0,246.0,47124.0,49126.0
+Inner Sunset,81,85.0,293.0,46470.0,58013.0
+West of Twin Peaks,46,94.0,284.0,45135.0,46428.0
+Inner Richmond,104,85.0,286.0,41864.0,50913.0
+Marina,93,75.0,377.0,39931.0,60742.0
+Visitacion Valley,37,89.0,222.0,39811.0,44115.0
+Twin Peaks,31,81.0,333.0,38651.0,56703.0
+Ocean View,40,78.0,238.0,38510.0,54901.0
+Bernal Heights,134,78.0,287.0,36464.0,49181.0
+Noe Valley,134,81.0,297.0,34686.0,47762.0
+Western Addition,189,74.0,306.0,34569.0,46071.0
+Potrero Hill,80,81.0,315.0,33829.0,44660.0
+Mission,172,84.0,275.0,31666.0,41356.0
+Pacific Heights,90,72.0,352.0,31474.0,44724.0
+Bayview,71,83.0,273.0,30047.0,38739.0
+Haight Ashbury,115,73.0,310.0,29113.0,40410.0
+South of Market,204,76.0,271.0,25329.0,34484.0
+Russian Hill,91,68.0,385.0,17966.0,42589.0
+Nob Hill,125,59.0,287.0,12797.0,26442.0
+Downtown/Civic Center,366,47.0,284.0,0.0,12558.0
+Financial District,90,29.0,629.0,0.0,23636.0
+Chinatown,52,44.0,224.0,0.0,24551.0
+North Beach,132,44.0,563.0,0.0,34749.0
